@@ -1,1 +1,1 @@
-# Diabetes-Prediction-using-Machine-Learning
+#Diabetes prediction using ML
